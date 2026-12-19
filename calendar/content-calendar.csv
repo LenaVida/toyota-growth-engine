@@ -1,0 +1,5 @@
+id,status,format,topic,model_year,market,trim,primary_language,secondary_language,asset_status,fact_check_status,planned_date,notes
+T001,idea,carousel+teaser,Return feature: select Toyota model,,,,Persian,English,not_started,not_started,,Choose exact model/year/market/trim before research
+T002,idea,reel,One exterior design detail,,,,Persian,English,not_started,not_started,,Use rights-cleared footage only
+T003,idea,carousel,Inside the cabin: controls and usability,,,,Persian,English,not_started,not_started,,Verify feature availability by grade and market
+T004,idea,story,Audience question: favorite Toyota generation,,,,Persian,English,not_started,not_started,,Use a clear, specific question
